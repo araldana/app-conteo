@@ -90,7 +90,7 @@ btn_reiniciar = tk.Button(
     text="Reset", 
     command=reiniciar, 
     font=("Arial", 18), 
-    bg="#F44336", # Rojo
+    bg="#F44336", # Rojo  
     fg="white", 
     width=5
 )
