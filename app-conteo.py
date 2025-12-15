@@ -11,23 +11,22 @@ from tkinter import messagebox
 # 1. Variable de estado global para el conteo
 contador = 0
 
-def actualizar_conteo():
-    """Función para actualizar la etiqueta (label) en la GUI."""
-    # Usamos f-string para formatear el texto
+def update_count():
+    """Function to update the label in the GUI."""
     etiqueta_conteo.config(text=f"{contador}")
 
 def incrementar():
     """Procedimiento para sumar 1 al contador."""
     global contador
     contador += 1
-    actualizar_conteo()
+    update_count()
 
 def decrementar():
     """Procedimiento para restar 1 al contador, evitando números negativos."""
     global contador
     if contador > 0:
         contador -= 1
-        actualizar_conteo()
+        update_count()
     elif contador == 0:
         # Mensaje opcional cuando ya está en cero
         messagebox.showinfo("Límite", "El conteo ya está en 0.")
@@ -36,7 +35,7 @@ def reiniciar():
     """Procedimiento para establecer el contador a cero."""
     global contador
     contador = 0
-    actualizar_conteo()
+    update_count()
 
 # --- Configuración de la Interfaz Gráfica (GUI) ---
 
